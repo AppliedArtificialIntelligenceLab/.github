@@ -3,7 +3,7 @@
 Welcome to the official GitHub organization of the **Artificial Intelligence Research Lab** at the **Democritus University of Thrace (DUTH)**.
 
 ## About Us
-Our lab conducts high-level, interdisciplinary research focused on the study, design, and development of Artificial Intelligence methodologies, algorithms, and software/hardware systems. Beyond fundamental and applied research, we provide educational and consulting services and drive developmental and entrepreneurial initiatives powered by AI technologies.
+Our lab conducts high-level, interdisciplinary research focused on the study, design, and development of Artificial Intelligence methodologies, algorithms, and software systems. Beyond fundamental and applied research, we provide educational and consulting services and drive developmental initiatives powered by AI technologies.
 
 ## Research Focus Areas
 
@@ -21,7 +21,7 @@ Our lab conducts high-level, interdisciplinary research focused on the study, de
 ## What You'll Find Here
 * Official implementations of our published research papers
 * Open-source libraries, frameworks, and benchmarks
-* Curated datasets, synthetic data tools, and educational resources
+* Public datasets, synthetic data tools, and educational resources
 
 ## Connect With Us
 * **Website:** [[AAI Lab](https://aailab.cs.duth.gr/)]
